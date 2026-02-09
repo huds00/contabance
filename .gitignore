@@ -1,0 +1,7 @@
+*.txt
+/ConsoleApp1/ConsoleApp1/obj/Debug
+/ConsoleApp1/ConsoleApp1/bin/Debug
+*.json
+*.targets
+*.props
+*.vsidx
