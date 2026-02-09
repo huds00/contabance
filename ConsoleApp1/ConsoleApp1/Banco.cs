@@ -8,5 +8,8 @@ namespace ConsoleApp1
 {
     internal class Banco
     {
+            public string Nome { get; set; }
+            public string CodigoBACEN { get; set; }
+        
     }
 }
